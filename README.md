@@ -25,6 +25,8 @@ This repository holds no source code, only the InsurGateway Tunnel desktop app r
 
 Installed apps update themselves from the latest release here: the per-user Windows install through its own updater, macOS and Linux through Velopack. The machine-wide Windows install is updated together with the service.
 
+An app installed before these releases (version 0.3.x, in `%LocalAppData%\InsurGateway.Tunnel`) does not update itself to them. Run the per-user `igw-tunnel-user-win-x64-Setup.exe` once, as the same user: it removes the old copy, and the app stays paired. After the machine-wide `igw-tunnel-win-x64-Setup.exe`, the service starts unpaired: pair it in the service's window right after the installation.
+
 ## Integrity
 
 The Windows update package `igw-tunnel-desktop-win-x64.zip` and the macOS and Linux update packages (`*-full.nupkg`) carry a `.sig`, an ECDSA P-256 signature that the updater verifies before it applies a package. Windows files have a `.sha256`; macOS and Linux files have none.

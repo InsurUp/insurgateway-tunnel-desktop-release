@@ -23,6 +23,8 @@ Bu repoda kaynak kod yoktur, yalnızca InsurUp'ın yayın hattının yayımladı
 
 Kurulu uygulamalar kendilerini buradaki son sürümden günceller: Windows kullanıcı başına kurulum kendi güncelleyicisiyle, macOS ve Linux Velopack ile. Windows makine geneli kurulum servisle birlikte güncellenir.
 
+Bu sürümlerden önce kurulmuş bir uygulama (0.3.x sürümü, `%LocalAppData%\InsurGateway.Tunnel` içinde) kendini bunlara güncellemez. Kullanıcı başına `igw-tunnel-user-win-x64-Setup.exe` dosyasını aynı kullanıcıyla bir kez çalıştırın: eski kopyayı kaldırır ve uygulama eşleştirilmiş kalır. Makine geneli `igw-tunnel-win-x64-Setup.exe` ile kurulumdan sonra servis eşleştirilmemiş başlar: kurulumdan hemen sonra servisin penceresinden eşleştirin.
+
 ## Bütünlük
 
 Windows güncelleme paketi `igw-tunnel-desktop-win-x64.zip` ile macOS ve Linux güncelleme paketleri (`*-full.nupkg`) bir `.sig` taşır: güncelleyicinin paketi uygulamadan önce doğruladığı ECDSA P-256 imzası. Windows dosyalarında `.sha256` vardır; macOS ve Linux dosyalarında yoktur.
